@@ -5,7 +5,7 @@
       <h2>¡Hola! <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30"></h2>
       <p><i>Me llamo Claudio, desarrollo soluciones de <b>Analytics, IA Predictiva y Automatización Inteligente</b> para empresas que buscan tomar mejores decisiones con datos en tiempo real.</i></p>
       <p><i>Implemento dashboards predictivos, agentes conversacionales y sistemas de gestión con facturación electrónica certificada.</i></p>
-      <p>&nbsp;&ensp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<i>Para consultas y demos, contáctame en <a href="https://nexwebs.soy.pe"><b>nexwebs.soy.pe</b></a></i></p>
+      <p>&nbsp;&ensp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<i>Para consultas y demos, contáctame en <a href="https://quantiva.tyr.pe/"><b>nexwebs.soy.pe</b></a></i></p>
     </td>
   </tr>
   <tr>
