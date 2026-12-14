@@ -19,12 +19,12 @@
     <td align="center">
       <img src="https://skillicons.dev/icons?i=java,py,cs,js,php" alt="Java, Python, C#, JavaScript, PHP" />
     </td>
-    <td align="center">
-      <img src="https://skillicons.dev/icons?i=spring,dotnet,laravel,vue" alt="Spring, .NET, Laravel, Vue" />
-      <br>
-      <img src="https://img.shields.io/badge/Inertia.js-9553E9?style=for-the-badge&logo=inertia&logoColor=white" alt="Inertia.js" />
-      <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
-    </td>
+  <td align="center">
+    <img src="https://skillicons.dev/icons?i=spring,dotnet,laravel,django,htmx" alt="Spring, Django, .NET,  HTMX, Laravel" />
+    <br>
+    <img src="https://img.shields.io/badge/Inertia.js-9553E9?style=for-the-badge&logo=inertia&logoColor=white" alt="Inertia.js" />
+    <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
+  </td>
   </tr>
   <tr>
     <th width="50%">🗄️ Bases de Datos</th>
